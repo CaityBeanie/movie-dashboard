@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Movie Dashbard</title>
+
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1>Lesbian Movie Dashboard</h1>
+<!--Filter-->
+<div class="filter-container">
+    <label for="genre">Filter by genre:</label>
+    <select id="genre">
+        <option value="all">All</option>
+    </select>
+
+    <label for="sort">Sort by:</label>
+    <select id="sort">
+        <option value="none">None</option>
+        <option value="year-asc">Year ↑</option>
+        <option value="year-desc">Year ↓</option>
+        <option value="rating-asc">Rating ↑</option>
+        <option value="rating-desc">Rating ↓</option>
+    </select>
+</div>
+
+<!--Table-->
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Year</th>
+                <th>Genre</th>
+                <th>Rating</th>
+            </tr>
+        </thead>
+
+        <tbody id="table-body">
+            <!--JS Insert-->
+        </tbody>
+    </table>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

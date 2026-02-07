@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px;
+    background-color:rgb(230, 199, 216);
+}
+
+h1 {
+    font-family: "Bungee Shade", sans-serif;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    color: black;
+}
+
+h1:hover {
+  background: linear-gradient(90deg,#ff871c 0%, #ffa14c 25%, #ff871c 50%, #ffa14c 75%, #ff871c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  background-size: 300%;
+  animation: wave 3s linear infinite;
+}
+
+@keyframes wave{
+    0% { background-position: 0% center;}
+    100% {background-position: 300% center;}
+}
+
+.filter-container {
+    text-align: center;
+    margin-bottom: 25px;
+    
+}
+
+#genre {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#sort{
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 20px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th{
+    background-color: #f0f0f0;
+}
+
+tr:hover {
+    background-color: #e0e0e0;
+}
